@@ -16,16 +16,24 @@
   <link rel="stylesheet" href="homepage-media/lab-hero.css?v=20261026">
   <script src="homepage-media/lab-hero.js?v=20261026" defer></script>
 <style id="publication-reading-layout">
-  #publications > .container { max-width: 960px; }
-  #publications .publication-card { min-width: 0; }
+  #publications .publication-card { min-width: 0; padding: 18px 32px; }
+  #publications .publication-card h3 { margin: 10px 0 8px; }
+  #publications .publication-authors, #publications .publication-venue { margin: 4px 0; }
+  #publications .publication-affiliations { margin-top: 10px; padding-top: 8px; }
+  #publications .text-link { margin-top: 6px; }
+  #publications .publication-poster { margin-top: 12px; }
+  #publications .publication-poster summary { padding: 10px 18px; }
   #publications .publication-manuscript .submission-status { max-width: 100%; border-radius: 10px; line-height: 1.6; }
-  #publications .publication-abstract { margin-top: 20px; border-top: 1px solid #e2e8f0; }
-  #publications .publication-abstract summary { padding: 14px 0; color: #294f83; font-size: 16px; font-weight: 600; cursor: pointer; }
+  #publications .publication-abstract { margin-top: 10px; border-top: 1px solid #e2e8f0; }
+  #publications .publication-abstract summary { padding: 8px 0; color: #294f83; font-size: 16px; font-weight: 600; cursor: pointer; }
   #publications .publication-abstract summary:focus-visible { outline: 3px solid #5a897e; outline-offset: 4px; border-radius: 4px; }
   #publications .publication-abstract-body { color: #51627d; font-size: 16px; line-height: 1.8; }
   #publications .publication-abstract-body p { margin: 0 0 16px; }
   #publications .publication-abstract-body p:last-child { margin-bottom: 0; }
   #publications .publication-correspondence { margin: 14px 0 0; overflow-wrap: anywhere; }
+  @media (max-width: 640px) {
+    #publications .publication-card { padding: 16px 20px; }
+  }
 </style>
 </head>
 <body>
